@@ -26,11 +26,11 @@ author:
   avatar           : "photo.jpg"
   name             : "Yihan Geng (耿依涵)"
   pronouns         : # example: "she/her"  
-  bio              : "Math & CS Undergraduate at Peking University"
+  bio              : "PhD Student at UC Berkeley"
   location         : "Beijing, China"
   employer         : # "Peking University"
   uri              : # URL
-  email            : "gengyihan@stu.pku.edu.cn" 
+  email            : "yihan_geng@berkeley.edu" 
 
   # Academic websites
   academia         : # URL
