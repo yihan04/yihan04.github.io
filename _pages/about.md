@@ -16,6 +16,12 @@ Publications
 ======
 \* stands for equal contribution or core contributor. You can also refer to my [Google Scholar](https://scholar.google.com/citations?user=9jts-VQAAAAJ&hl=zh-CN).
 
+- **Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research**, *Preprint*
+  <br/>
+  Bohan Lyu\*, Hengyu Fu\*, Zhifei Li\*, Siqiao Huang\*, Jiaru Zhang\*, Fang Wu\*, Wenduo Cheng\*, Wenkun He\*, Zichen Wang\*, Ji Xie\*, Shuaike Shen\*, Bingda Tang\*, Qixin Xu\*, Haozhe Jiang\*, Zixuan Wang\*, Xingyu Dang\*, Jingxu Xie\*, Zhining Zhang\*, Yucheng Yang\*, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, Kunjun Li, Zirui Wang, Zeyun Deng, Benhao Huang, Sumanth Varambally, Salva Rühling Cachay, Kun Wang, Hantao Lou, Yihan Geng, Hermann Kumbong, Yichuan Wang, Wenhao Chai, Xingyang Li, Runhan Huang, Xiangcheng Zhang, Yanay Rosen, Xinyue Ai, Zeyuan Hu, Evan Trop, Fan Nie, Haotian Ye, Yiran Zhang, Rushi Qiang, Yunjia He, Xinghan Li, Yuetai Li, Xinyang Han, Chengshuai Shi, Yadi Cao, Ruqi Zhang, Ziran Wang, Chao Beyond Zhou, Rose Yu, Serina Chang, Max Simchowitz, Louis-Philippe Morency, Jian Ma, Yilun Du, Kannan Ramchandran, Trevor Darrell, Pieter Abbeel, Jason D. Lee, Jose Blanchet, Jure Leskovec, Ravi Netravali, Tri Dao, Danqi Chen, Jiantao Jiao, Ion Stoica, Dawn Song
+  <br/>
+  [[Paper](https://arxiv.org/abs/2612.03329)] [[Website](https://fantastic-ml.com/)] [[Code](https://github.com/imbernoulli/fantastic-ml)]
+
 - **Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction**, *ICLR 2026*
   <br/>
   Yong Lin\*, Shange Tang\*, Bohan Lyu\*, Ziran Yang\*, Jui-Hui Chung\*, Haoyu Zhao\*, Lai Jiang\*, **Yihan Geng\***, Jiawei Ge, Jingruo Sun, Jiayun Wu, Jiri Gesi, Ximing Lu, David Acuna, Kaiyu Yang, Hongzhou Lin\*, Yejin Choi, Danqi Chen, Sanjeev Arora, Chi Jin\*
